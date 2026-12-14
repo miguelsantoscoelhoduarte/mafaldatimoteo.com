@@ -32,11 +32,15 @@ const Hero: FC = () => {
         </span>
       </h1>
       <p className={styles.lede}>
-        Biomedical engineer turned data scientist. I clean, test and visualise
-        data to turn it into clear decisions — in healthcare and in business.
+        I bring an engineering mindset to data science, combining analytical
+        rigour and business understanding to turn complex data into actionable
+        insights across healthcare and business.
       </p>
       <div className={styles.actions}>
-        <a className={styles.primary} href="#projects">
+        <Link className={styles.primary} to="/pages/contacts">
+          Let’s connect
+        </Link>
+        <a className={styles.secondary} href="#projects">
           See my projects
         </a>
         <Link className={styles.secondary} to="/pages/about">
