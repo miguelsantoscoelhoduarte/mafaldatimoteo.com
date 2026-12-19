@@ -22,10 +22,10 @@
 \input{glyphtounicode}
 
 % fontawesome
-\usepackage{fontawesome5}
+% Contact details are plain text; icon fonts are not required.
 
 % fixed width
-\usepackage[scale=0.90,lf]{FiraMono}
+\IfFileExists{FiraMono.sty}{\usepackage[scale=0.90,lf]{FiraMono}}{\usepackage{courier}}
 
 % light-grey
 \definecolor{light-grey}{gray}{0.83}
@@ -35,19 +35,8 @@
 \DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
 \DeclareTextFontCommand{\texteb}{\ebseries}
 
-% custom underilne
-\usepackage{contour}
-\usepackage[normalem]{ulem}
-\renewcommand{\ULdepth}{1.8pt}
-\contourlength{0.8pt}
-\newcommand{\myuline}[1]{%
-  \uline{\phantom{#1}}%
-  \llap{\contour{white}{#1}}%
-}
-
-
 % custom font: helvetica-style
-\usepackage{tgheros}
+\IfFileExists{tgheros.sty}{\usepackage{tgheros}}{\usepackage{helvet}}
 \renewcommand*\familydefault{\sfdefault} 
 %% Only if the base font of the document is to be sans serif
 \usepackage[T1]{fontenc}
@@ -155,13 +144,22 @@
 
 \section{SUMMARY}
 
-Junior Data Analyst with a degree in Biomedical Engineering and practical experience in Python, SQL, statistical analysis and data visualisation.
-Recently completed the Mayerfeld Data Analyst Practicum and currently pursuing a Postgraduate Programme in Artificial Intelligence and Machine Learning. Experienced in preparing and analysing data, testing hypotheses and translating complex findings into clear, actionable insights.
-Known for a structured and analytical approach, strong ownership and effective communication with both technical and non-technical stakeholders.
+Product Controller Intern at NTT DATA with a degree in Biomedical Engineering and a background in data analytics. Experienced in Excel-based business and financial reporting, data validation, KPI analysis and report automation, with practical experience in Python, SQL and Tableau and exposure to Power BI. Currently pursuing a Postgraduate Programme in Artificial Intelligence and Machine Learning. Skilled at translating complex data into actionable insights for business stakeholders.
 
 %-----------EXPERIENCE-----------
 \section{EXPERIENCE}
   \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {NTT DATA}{Oct. 2026 -- Present}
+      {Product Controller Intern}{Portugal}
+
+      \resumeItemListStart
+        \resumeItem{Prepare and maintain \textbf{financial and operational reports} in Excel, monitoring revenue, commercial pipeline, backlog and project-related KPIs.}
+        \resumeItem{Consolidate and validate data from multiple sources using \textbf{Power Query, PivotTables and advanced Excel formulas} (XLOOKUP, GETPIVOTDATA), improving reporting consistency and accuracy.}
+        \resumeItem{Perform monthly and year-over-year analyses, reconcile figures across reports and investigate discrepancies to support business and management decisions.}
+        \resumeItem{Support \textbf{Power BI reporting and dashboard analysis}, working with semantic models and cross-checking indicators against Excel-based analyses.}
+      \resumeItemListEnd
 
     \resumeSubheading
       {Mayerfeld Consulting}{2026 -- 2026}
@@ -198,7 +196,7 @@ Known for a structured and analytical approach, strong ownership and effective c
         \resumeItem{Enhanced \textbf{decision-making and teamwork} capabilities through the execution of complex sporting events and competitive strategies}
       \resumeItemListEnd
 
-    \newpage    
+    
 
     \resumeSubheading
       {IST}{2020 -- 2021}
@@ -299,7 +297,7 @@ Conducted an end-to-end analysis of customer, transaction, website session and m
 
  \begin{itemize}[leftmargin=0in, label={}]
     \item \textbf{Excel and Power BI} \\
-    Foundational experience in data preparation, analysis, visualisation and dashboard creation.
+    Excel: advanced formulas, PivotTables, Power Query, reporting, data reconciliation and KPI analysis. Power BI: semantic models, dashboard analysis and reporting support.
 \end{itemize}
 
  \begin{itemize}[leftmargin=0in, label={}]
