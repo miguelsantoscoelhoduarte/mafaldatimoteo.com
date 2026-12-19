@@ -32,7 +32,7 @@ const Hero: FC = () => {
         </span>
       </h1>
       <p className={styles.lede}>
-        I bring an engineering mindset to data science, combining analytical
+        I bring an engineering mindset to data analytics, combining analytical
         rigour and business understanding to turn complex data into actionable
         insights across healthcare and business.
       </p>

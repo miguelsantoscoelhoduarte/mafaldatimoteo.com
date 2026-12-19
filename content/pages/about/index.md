@@ -4,11 +4,11 @@ template: "page"
 socialImage: "./image.jpg"
 ---
 
-<p class="lede">Hi, I'm Mafalda — a biomedical engineer who fell for data. I'm now a <strong>Product Controller Intern at NTT DATA</strong>, turning complex data into clear, practical decisions.</p>
+<p class="lede">Hi, I'm Mafalda — a biomedical engineer who fell for data. I'm now a <strong>Junior Data Analyst at NTT DATA</strong>, turning complex data into clear, practical decisions.</p>
 
 <div class="callout">
   <span class="eyebrow">New chapter · October 2026</span>
-  <p><strong>I've joined NTT DATA as a Product Controller Intern.</strong> After my degree at Técnico and the Data Analyst programme at Mayerfeld Consulting, this is the start of my professional career in data — while I keep studying AI and Machine Learning at IADE.</p>
+  <p><strong>I've joined NTT DATA as a Junior Data Analyst.</strong> After my degree at Técnico and the Data Analyst programme at Mayerfeld Consulting, this is the start of my professional career in data — while I keep studying AI and Machine Learning at IADE.</p>
 </div>
 
 ## How I work
@@ -19,7 +19,7 @@ Engineering taught me to approach problems with analytical thinking, scientific 
 
 <div class="timeline">
   <div class="entry current">
-    <h3>Product Controller Intern</h3>
+    <h3>Junior Data Analyst</h3>
     <p class="where"><strong>NTT DATA</strong> · Oct 2026 – Present</p>
     <p>Supporting financial and operational reporting, revenue and pipeline analysis, data cleaning and reconciliation in Excel, including Power Query, Power Pivot and PivotTables, alongside Power BI reporting and dashboard analysis.</p>
   </div>
