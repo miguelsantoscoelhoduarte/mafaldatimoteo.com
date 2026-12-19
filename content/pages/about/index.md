@@ -25,7 +25,7 @@ Engineering taught me to approach problems with analytical thinking, scientific 
   </div>
   <div class="entry">
     <h3>Data Analyst Internship Program</h3>
-    <p class="where">Mayerfeld Consulting · 2026</p>
+    <p class="where">Mayerfeld Consulting · June 2026 – July 2026</p>
     <ul>
       <li>Analysed customer, transaction, session and campaign data in Python.</li>
       <li>Cleaned, transformed and validated datasets before analysis.</li>
