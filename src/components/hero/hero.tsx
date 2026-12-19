@@ -9,7 +9,7 @@ import * as styles from "./hero.module.scss";
 const facts = [
   { label: "Background", value: "Biomedical Engineering · IST" },
   { label: "Studying", value: "Postgrad in AI & ML · IADE" },
-  { label: "Toolkit", value: "Python · SQL · Tableau" },
+  { label: "Toolkit", value: "Python · Excel · SQL · Power BI · Tableau" },
 ];
 
 const Hero: FC = () => {
