@@ -4,11 +4,11 @@ template: "page"
 socialImage: "./image.jpg"
 ---
 
-<p class="lede">Hi, I'm Mafalda — a biomedical engineer who fell for data. I'm now a <strong>Junior Data Scientist at NTT DATA</strong>, turning complex data into clear, practical decisions.</p>
+<p class="lede">Hi, I'm Mafalda — a biomedical engineer who fell for data. I'm now a <strong>Product Controller Intern at NTT DATA</strong>, turning complex data into clear, practical decisions.</p>
 
 <div class="callout">
   <span class="eyebrow">New chapter · October 2026</span>
-  <p><strong>I've joined NTT DATA as a Junior Data Scientist.</strong> After my degree at Técnico and the Data Analyst programme at Mayerfeld Consulting, this is the start of my professional career in data — while I keep studying AI and Machine Learning at IADE.</p>
+  <p><strong>I've joined NTT DATA as a Product Controller Intern.</strong> After my degree at Técnico and the Data Analyst programme at Mayerfeld Consulting, this is the start of my professional career in data — while I keep studying AI and Machine Learning at IADE.</p>
 </div>
 
 ## How I work
@@ -19,9 +19,9 @@ Engineering taught me to approach problems with analytical thinking, scientific 
 
 <div class="timeline">
   <div class="entry current">
-    <h3>Junior Data Scientist</h3>
+    <h3>Product Controller Intern</h3>
     <p class="where"><strong>NTT DATA</strong> · Oct 2026 – Present</p>
-    <p>Starting my career in data science, applying Python, SQL, statistics and machine learning to real business problems.</p>
+    <p>Supporting financial and operational reporting, revenue and pipeline analysis, data cleaning and reconciliation in Excel, including Power Query, Power Pivot and PivotTables, alongside Power BI reporting and dashboard analysis.</p>
   </div>
   <div class="entry">
     <h3>Data Analyst Internship Program</h3>
@@ -54,6 +54,11 @@ Engineering taught me to approach problems with analytical thinking, scientific 
     <ul class="chips"><li>Python</li><li>pandas</li><li>NumPy</li></ul>
   </div>
   <div class="card">
+    <h4>Business intelligence</h4>
+    <p>Financial reporting, KPIs, data reconciliation and commercial analysis.</p>
+    <ul class="chips"><li>Excel</li><li>Power Query</li><li>Power Pivot</li><li>PivotTables</li><li>Power BI</li></ul>
+  </div>
+  <div class="card">
     <h4>Databases</h4>
     <p>Extraction, joins, aggregation and relational design.</p>
     <ul class="chips"><li>SQL</li><li>PostgreSQL</li><li>SQL Server</li></ul>
@@ -65,8 +70,8 @@ Engineering taught me to approach problems with analytical thinking, scientific 
   </div>
   <div class="card">
     <h4>Machine learning</h4>
-    <p>Predictive modelling and AI — growing through my postgrad and day-to-day work.</p>
-    <ul class="chips"><li>Predictive modelling</li><li>Azure AI</li></ul>
+    <p>Hands-on postgraduate projects in supervised learning, feature engineering, model evaluation and responsible AI.</p>
+    <ul class="chips"><li>scikit-learn</li><li>Regression</li><li>Classification</li><li>Cross-validation</li><li>Explainable AI</li></ul>
   </div>
 </div>
 

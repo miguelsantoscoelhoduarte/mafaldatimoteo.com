@@ -1,11 +1,11 @@
 {
   "title": "Portfolio by Mafalda Timóteo",
   "url": "https://mafaldatimoteo.com",
-  "description": "Junior Data Scientist at NTT DATA with a Biomedical Engineering background. I turn complex data into clear insights that support better decisions in healthcare and business.",
+  "description": "Product Controller Intern at NTT DATA and Biomedical Engineering graduate. Exploring machine learning and business analytics to turn complex data into clear decisions.",
   "copyright": "© All rights reserved.",
   "googleAnalyticsId": "G-MSQGQG14PK",
   "pathPrefix": "/",
-  "feedLimit": 4,
+  "feedLimit": 8,
   "menu": [
     {
       "title": "Projects",
@@ -27,7 +27,7 @@
   "author": {
     "title": "Mafalda Timóteo",
     "photo": "/profile.jpeg",
-    "description": "Biomedical engineer turned data scientist. I turn messy data into clear decisions in healthcare and business.",
+    "description": "Biomedical Engineering graduate working in product controlling and studying AI & Machine Learning. Turning data into clear decisions.",
     "contacts": [
       {
         "name": "linkedin",
@@ -42,7 +42,7 @@
         "contact": ""
       }
     ],
-    "role": "Junior Data Scientist",
+    "role": "Product Controller Intern",
     "company": "NTT DATA"
   }
 }
